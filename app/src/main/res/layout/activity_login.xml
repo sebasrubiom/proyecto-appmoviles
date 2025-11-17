@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray_background"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <!--  titulo -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="68dp"
+        android:layout_marginBottom="48dp"
+        android:text="Reserved.cl"
+        android:textColor="@color/blue_primary"
+        android:textSize="36sp"
+        android:textStyle="bold" />
+
+    <!--  email -->
+
+    <!--  contraseña -->
+
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginBottom="16dp"
+        android:background="@android:color/white"
+        android:hint="Correo electrónico"
+        android:inputType="textEmailAddress"
+        android:padding="16dp" />
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginBottom="24dp"
+        android:background="@android:color/white"
+        android:hint="Contraseña"
+        android:inputType="textPassword"
+        android:padding="16dp" />
+
+    <!-- boton iniciar sesion -->
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="@color/blue_primary"
+        android:text="Iniciar Sesión"
+        android:textSize="16sp" />
+
+    <!-- boton continuar sin cuenta -->
+    <Button
+        android:id="@+id/btnContinueWithoutAccount"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="@color/teal_700"
+        android:text="Continuar sin cuenta"
+        android:textSize="16sp" />
+
+    <!-- boton crear c uenta -->
+    <Button
+        android:id="@+id/btnCreateAccount"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:backgroundTint="@color/purple_500"
+        android:text="Crear cuenta"
+        android:textSize="16sp" />
+
+</LinearLayout>
